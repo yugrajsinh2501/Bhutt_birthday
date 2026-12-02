@@ -4,652 +4,261 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#13091e">
-
 <title>For My Bhuttduuu ❤️</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:radial-gradient(ellipse at top,#63234e,#25102e 50%,#100817);
+  color:#fff1f8;font-family:'Poppins',sans-serif;text-align:center;
+  min-height:100vh;overflow-x:hidden
 }
-
-body {
-  background:
-    radial-gradient(ellipse at top,#63234e,#25102e 50%,#100817);
-  color:#fff1f8;
-  font-family:'Poppins',sans-serif;
-  text-align:center;
-  min-height:100vh;
-  overflow-x:hidden;
+body:before{
+  content:"";position:fixed;inset:0;
+  background-image:radial-gradient(#fff 1px,transparent 1px);
+  background-size:37px 37px;opacity:.18;pointer-events:none
 }
-
-body:before {
-  content:"";
-  position:fixed;
-  inset:0;
-  background-image:radial-gradient(#ffffff 1px,transparent 1px);
-  background-size:37px 37px;
-  opacity:.18;
-  pointer-events:none;
+.screen{
+  position:relative;z-index:2;min-height:100vh;width:min(100%,650px);
+  margin:auto;padding:45px 22px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center
 }
-
-.screen {
-  position:relative;
-  z-index:2;
-  min-height:100vh;
-  width:min(100%,650px);
-  margin:auto;
-  padding:45px 22px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
+.hide{display:none!important}
+.gold{color:#ffdcaa;text-shadow:0 0 25px #f6c88b99}
+.pink{color:#ff9fcf;text-shadow:0 0 25px #ff78b588}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,12vw,80px);line-height:1.1;font-weight:500}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(35px,9vw,55px);font-weight:500}
+.eyebrow{font-size:10px;letter-spacing:5px;color:#f8d6a5;margin-bottom:24px}
+.subtitle{font-size:13px;color:#e6c8da;line-height:2;max-width:390px;margin:22px auto}
+.line{height:1px;width:85px;background:linear-gradient(90deg,transparent,#ffda9f,transparent);margin:25px auto}
+.btn{
+  padding:16px 29px;border-radius:50px;border:1px solid #ffdfb9;
+  background:linear-gradient(110deg,#e58bb8,#f8d49b);color:#39152d;
+  font-size:11px;font-weight:700;letter-spacing:2px;
+  box-shadow:0 0 30px #ff9fc955;margin:12px;cursor:pointer;transition:.3s
 }
-
-.hide {display:none!important;}
-
-.gold {
-  color:#ffdcaa;
-  text-shadow:0 0 25px #f6c88b99;
-}
-
-.pink {
-  color:#ff9fcf;
-  text-shadow:0 0 25px #ff78b588;
-}
-
-.script {
-  font-family:'Great Vibes',cursive;
-  font-weight:400;
-}
-
-h1 {
-  font-family:'Cormorant Garamond',serif;
-  font-size:clamp(48px,12vw,80px);
-  line-height:1.1;
-  font-weight:500;
-}
-
-h2 {
-  font-family:'Cormorant Garamond',serif;
-  font-size:clamp(35px,9vw,55px);
-  font-weight:500;
-}
-
-.eyebrow {
-  font-size:10px;
-  letter-spacing:5px;
-  color:#f8d6a5;
-  margin-bottom:24px;
-}
-
-.subtitle {
-  font-size:13px;
-  color:#e6c8da;
-  line-height:2;
-  max-width:390px;
-  margin:22px auto;
-}
-
-.line {
-  height:1px;
-  width:85px;
-  background:linear-gradient(90deg,transparent,#ffda9f,transparent);
-  margin:25px auto;
-}
-
-.btn {
-  padding:16px 29px;
-  border-radius:50px;
-  border:1px solid #ffdfb9;
-  background:linear-gradient(110deg,#e58bb8,#f8d49b);
-  color:#39152d;
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:2px;
-  box-shadow:0 0 30px #ff9fc955;
-  margin:12px;
-  cursor:pointer;
-  transition:.3s;
-}
-
-.btn:active {transform:scale(.93);}
-
-.glass {
-  width:100%;
-  padding:30px 20px;
-  border:1px solid #ffdcaa66;
-  border-radius:25px;
+.btn:active{transform:scale(.93)}
+.glass{
+  width:100%;padding:30px 20px;border:1px solid #ffdcaa66;border-radius:25px;
   background:linear-gradient(145deg,#ffffff17,#ffffff05);
-  box-shadow:0 15px 55px #0005;
-  backdrop-filter:blur(12px);
+  box-shadow:0 15px 55px #0005;backdrop-filter:blur(12px)
 }
+.big-icon{font-size:65px;margin:18px;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.fade{animation:fade 1.5s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+.envelope{font-size:100px;animation:float 2s infinite alternate;filter:drop-shadow(0 0 25px #ff8fbd)}
+@keyframes float{to{transform:translateY(-15px) rotate(3deg)}}
 
-.big-icon {
-  font-size:65px;
-  margin:18px;
-  animation:pulse 2s infinite;
+/* Romantic password welcome screen */
+#passwordScreen{
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 18%,#a52d7180,transparent 38%),
+    radial-gradient(circle at 15% 85%,#6d245b88,transparent 35%),
+    linear-gradient(145deg,#09030e,#25102e 55%,#100817)
 }
-
-@keyframes pulse {
-  50% {transform:scale(1.16);}
+#passwordScreen:before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;
+  background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ff8acb 1px,transparent 1px);
+  background-size:45px 45px,75px 75px;animation:stars 14s linear infinite
 }
-
-.fade {
-  animation:fade 1.5s ease both;
+@keyframes stars{to{background-position:100px 150px,-80px 100px}}
+.password-content{position:relative;z-index:2;width:100%;max-width:480px}
+.password-lock{
+  font-size:78px;margin:8px 0 14px;display:inline-block;
+  filter:drop-shadow(0 0 18px #ff42ad);animation:heartBeat 1.5s infinite
 }
-
-@keyframes fade {
-  from {opacity:0;transform:translateY(25px);}
-  to {opacity:1;transform:translateY(0);}
+@keyframes heartBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+#passwordScreen h1{text-shadow:0 0 15px #ff42ad,0 0 35px #ff42ad}
+#passwordScreen h2{text-shadow:0 0 20px #ff75c4}
+.password-input{
+  width:min(90%,320px);padding:16px 18px;border-radius:30px;
+  border:1px solid #ff75c4;background:#ffffff15;color:#fff;
+  text-align:center;font-size:15px;outline:none;backdrop-filter:blur(12px);
+  box-shadow:0 0 18px #ff42ad88
 }
-
-.envelope {
-  font-size:100px;
-  animation:float 2s infinite alternate;
-  filter:drop-shadow(0 0 25px #ff8fbd);
+.password-input::placeholder{color:#f4c5df}
+.password-input:focus{box-shadow:0 0 30px #ff42ad}
+#passwordScreen .btn{
+  background:linear-gradient(110deg,#ff55ad,#ffd6a0);
+  box-shadow:0 0 20px #ff42ad,0 0 40px #ff42ad55
 }
-
-@keyframes float {
-  to {transform:translateY(-15px) rotate(3deg);}
-}
+#errorMessage{min-height:25px;color:#ffd0e8;font-size:13px;margin-top:8px}
+.love-note{font-family:'Great Vibes',cursive;color:#ffd2e6;font-size:29px;margin-top:15px;text-shadow:0 0 14px #ff75b5}
+.floating-deco{position:fixed;z-index:1;pointer-events:none;animation:rise 8s linear forwards;opacity:.8}
 
 /* Balloons */
-
-.balloon-area {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px 12px;
-  width:100%;
-  max-width:400px;
-  margin:35px auto;
+.balloon-area{display:grid;grid-template-columns:repeat(3,1fr);gap:25px 12px;width:100%;max-width:400px;margin:35px auto}
+.balloon{
+  width:75px;height:100px;margin:auto;border:1px solid #ffffff66;border-radius:50%;
+  cursor:pointer;position:relative;
+  box-shadow:inset -12px -10px 20px #0005,inset 10px 10px 15px #ffffff55,0 0 20px #ffb0d044;
+  animation:float 2s infinite alternate
+}
+.balloon:nth-child(3n+1){background:linear-gradient(135deg,#ffb1d5,#bd327a)}
+.balloon:nth-child(3n+2){background:linear-gradient(135deg,#ffe6ac,#ae8138)}
+.balloon:nth-child(3n){background:linear-gradient(135deg,#d8baff,#7345ac)}
+.balloon:after{
+  content:"";position:absolute;left:33px;bottom:-10px;
+  border-left:5px solid transparent;border-right:5px solid transparent;border-top:12px solid #ff9fcf
+}
+.balloon.popped{animation:pop .5s forwards;pointer-events:none}
+@keyframes pop{30%{transform:scale(1.5)}100%{transform:scale(0);opacity:0}}
+#surpriseMessage{
+  font-family:'Cormorant Garamond',serif;font-size:27px;color:#ffdcaa;min-height:105px;
+  display:flex;align-items:center;justify-content:center;line-height:1.5;padding:15px 5px
 }
 
-.balloon {
-  width:75px;
-  height:100px;
-  margin:auto;
-  border:1px solid #ffffff66;
-  border-radius:50%;
-  cursor:pointer;
-  position:relative;
-  box-shadow:inset -12px -10px 20px #0005,
-             inset 10px 10px 15px #ffffff55,
-             0 0 20px #ffb0d044;
-  animation:float 2s infinite alternate;
+/* Letter and final celebration */
+.letter{border:1px solid #f7d99b77;border-radius:20px;padding:28px 20px;background:linear-gradient(145deg,#fff1f20d,#ffffff09)}
+.letter p{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.8;color:#ffe2ed;margin:15px 0}
+.cake{font-size:105px;margin:25px;animation:cake 2s infinite alternate;filter:drop-shadow(0 0 30px #ff91c8)}
+@keyframes cake{to{transform:translateY(-12px) scale(1.08)}}
+.love-message{
+  font-family:'Great Vibes',cursive;font-size:clamp(34px,8.5vw,51px);line-height:1.65;
+  overflow-wrap:anywhere;color:#ffd2e6;text-shadow:0 0 18px #ff75b5aa;padding:15px 4px
 }
-
-.balloon:nth-child(3n+1) {
-  background:linear-gradient(135deg,#ffb1d5,#bd327a);
+.final-card{
+  width:100%;padding:27px 17px;border:1px solid #f7d99b88;border-radius:25px;
+  background:linear-gradient(145deg,#ffffff17,#ffffff04);box-shadow:0 0 45px #ff92bd22
 }
-.balloon:nth-child(3n+2) {
-  background:linear-gradient(135deg,#ffe6ac,#ae8138);
-}
-.balloon:nth-child(3n) {
-  background:linear-gradient(135deg,#d8baff,#7345ac);
-}
-
-.balloon:after {
-  content:"";
-  position:absolute;
-  left:33px;
-  bottom:-10px;
-  border-left:5px solid transparent;
-  border-right:5px solid transparent;
-  border-top:12px solid #ff9fcf;
-}
-
-.balloon.popped {
-  animation:pop .5s forwards;
-  pointer-events:none;
-}
-
-@keyframes pop {
-  30% {transform:scale(1.5);}
-  100% {transform:scale(0);opacity:0;}
-}
-
-#surpriseMessage {
-  font-family:'Cormorant Garamond',serif;
-  font-size:27px;
-  color:#ffdcaa;
-  min-height:105px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  line-height:1.5;
-  padding:15px 5px;
-}
-
-/* Letter */
-
-.letter {
-  border:1px solid #f7d99b77;
-  border-radius:20px;
-  padding:28px 20px;
-  background:linear-gradient(145deg,#fff1f20d,#ffffff09);
-}
-
-.letter p {
-  font-family:'Cormorant Garamond',serif;
-  font-size:21px;
-  line-height:1.8;
-  color:#ffe2ed;
-  margin:15px 0;
-}
-
-/* Final */
-
-.cake {
-  font-size:105px;
-  margin:25px;
-  animation:cake 2s infinite alternate;
-  filter:drop-shadow(0 0 30px #ff91c8);
-}
-
-@keyframes cake {
-  to {transform:translateY(-12px) scale(1.08);}
-}
-
-.love-message {
-  font-family:'Great Vibes',cursive;
-  font-size:clamp(34px,8.5vw,51px);
-  line-height:1.65;
-  overflow-wrap:anywhere;
-  color:#ffd2e6;
-  text-shadow:0 0 18px #ff75b5aa;
-  padding:15px 4px;
-}
-
-.final-card {
-  width:100%;
-  padding:27px 17px;
-  border:1px solid #f7d99b88;
-  border-radius:25px;
-  background:linear-gradient(145deg,#ffffff17,#ffffff04);
-  box-shadow:0 0 45px #ff92bd22;
-}
-
-.heart {
-  position:fixed;
-  bottom:-40px;
-  z-index:5;
-  pointer-events:none;
-  animation:rise 7s linear forwards;
-}
-
-@keyframes rise {
-  to {
-    transform:translateY(-110vh) rotate(360deg);
-    opacity:0;
-  }
-}
-
-.confetti {
-  position:fixed;
-  z-index:10;
-  top:-20px;
-  width:9px;
-  height:15px;
-  animation:fall 5s linear forwards;
-}
-
-@keyframes fall {
-  to {
-    transform:translateY(110vh) rotate(900deg);
-    opacity:0;
-  }
-}
-
-.footer {
-  color:#cdaebf;
-  font-size:10px;
-  letter-spacing:2px;
-  margin-top:25px;
-}
-  /* ROMANTIC PASSWORD THEME */
-
-#passwordScreen {
-  background:
-    radial-gradient(circle at 50% 20%, #70204e88, transparent 45%),
-    radial-gradient(circle at bottom, #4b123e, #09030e 75%);
-  overflow:hidden;
-}
-
-#passwordScreen:before {
-  content:"";
-  position:absolute;
-  inset:0;
-  background-image:
-    radial-gradient(#fff 1px,transparent 1px),
-    radial-gradient(#ff8acb 1px,transparent 1px);
-  background-size:45px 45px,75px 75px;
-  animation:stars 12s linear infinite;
-  opacity:.4;
-  pointer-events:none;
-}
-
-@keyframes stars {
-  from {background-position:0 0,0 0;}
-  to {background-position:100px 150px,-80px 100px;}
-}
-
-#passwordScreen .big-icon {
-  font-size:85px;
-  filter:drop-shadow(0 0 25px #ff42ad);
-  animation:heartBeat 1.5s infinite;
-}
-
-@keyframes heartBeat {
-  0%,100% {transform:scale(1);}
-  50% {transform:scale(1.16);}
-}
-
-#passwordScreen h1 {
-  text-shadow:0 0 15px #ff42ad,0 0 35px #ff42ad;
-}
-
-#passwordScreen h2 {
-  text-shadow:0 0 20px #ff75c4;
-}
-
-#passwordScreen input {
-  outline:none;
-  border:1px solid #ff75c4 !important;
-  box-shadow:0 0 18px #ff42ad88;
-  backdrop-filter:blur(12px);
-}
-
-#passwordScreen input:focus {
-  box-shadow:0 0 30px #ff42ad;
-}
-
-#passwordScreen .btn {
-  background:linear-gradient(110deg,#ff55ad,#ffd6a0);
-  box-shadow:0 0 20px #ff42ad,0 0 40px #ff42ad55;
-  transition:.3s;
-}
-
-#passwordScreen .btn:active {
-  transform:scale(.94);
-}
-
-  function checkPassword() {
-
-  const password = document.getElementById("passwordInput").value;
-  const error = document.getElementById("errorMessage");
-
-  if(password === "Bhutt💕Yugraj") {
-
-    error.textContent = "Welcome to your magical world! 💖";
-
-    setTimeout(() => {
-      screen("s1");
-    }, 1000);
-
-  } else {
-
-    error.textContent = "Oops! Try again, my Bhuttduuu 🥺💕";
-
-    document.getElementById("passwordInput").value = "";
-
-  }
-}
+.heart{position:fixed;bottom:-40px;z-index:5;pointer-events:none;animation:rise 7s linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.confetti{position:fixed;z-index:10;top:-20px;width:9px;height:15px;animation:fall 5s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(900deg);opacity:0}}
+.footer{color:#cdaebf;font-size:10px;letter-spacing:2px;margin-top:25px}
+@media(max-width:380px){.screen{padding:30px 16px}.password-lock{font-size:68px}.eyebrow{letter-spacing:3px}}
 </style>
 </head>
 
 <body>
-
 <audio id="music" src="song.mp3" loop></audio>
 
-<!-- 1 INTRO -->
-
-<section class="screen hide" id="s1">
-
-  <div class="eyebrow">A SPECIAL DAY • A SPECIAL PERSON</div>
-
-  <div class="big-icon">🧿👻😘💕</div>
-
-  <h1 class="script pink">Heyyyy</h1>
-
-  <h1 class="gold">Bhuttduuuuu</h1>
-
-  <div class="line"></div>
-
-  <p class="subtitle">
-    A little world of magic, happiness and love
-    has been created especially for you.
+<!-- PASSWORD GATE: shown first -->
+<section class="screen" id="passwordScreen">
+  <div class="password-content fade">
+    <div class="eyebrow">✦ A LITTLE SURPRISE, MADE WITH LOVE ✦</div>
+    <div class="password-lock">💗🔐</div>
+    <h1 class="script pink">A Secret World</h1>
+    <h2 class="gold">Only For Bhuttduuu</h2>
+    <div class="line"></div>
+    <p class="subtitle">Welcome to my little world, Bhuttduuu...<br>A beautiful surprise is waiting just for you. 🥹💕</p>
+    <input class="password-input" type="password" id="passwordInput" placeholder="Enter your secret password" autocomplete="off">
     <br>
-    Are you ready for something special? 🥹
-  </p>
-
-  <button class="btn" onclick="start()">
-    ENTER YOUR MAGIC WORLD ✨
-  </button>
-
-  <div class="footer">MADE WITH LOTS OF LOVE ❤️</div>
-
+    <button class="btn" onclick="checkPassword()">UNLOCK MY SURPRISE ❤️</button>
+    <p id="errorMessage" aria-live="polite"></p>
+    <div class="love-note">Made with endless love 💕</div>
+    <div class="footer">JUST FOR YOU • FOREVER SPECIAL</div>
+  </div>
 </section>
 
+<!-- 1 INTRO -->
+<section class="screen hide" id="s1">
+  <div class="eyebrow">A SPECIAL DAY • A SPECIAL PERSON</div>
+  <div class="big-icon">🧿👻😘💕</div>
+  <h1 class="script pink">Heyyyy</h1>
+  <h1 class="gold">Bhuttduuuuu</h1>
+  <div class="line"></div>
+  <p class="subtitle">A little world of magic, happiness and love has been created especially for you.<br>Are you ready for something special? 🥹</p>
+  <button class="btn" onclick="start()">ENTER YOUR MAGIC WORLD ✨</button>
+  <div class="footer">MADE WITH LOTS OF LOVE ❤️</div>
+</section>
 
 <!-- 2 ENVELOPE -->
-
 <section class="screen hide" id="s2">
-
   <div class="eyebrow">✦ A SECRET LETTER ✦</div>
-
   <div class="envelope">💌</div>
-
   <h2 class="script pink">Something for you...</h2>
-
-  <p class="subtitle">
-    Before the celebrations begin,
-    there is a little message waiting
-    inside this special envelope.
-  </p>
-
-  <button class="btn" onclick="openLetter()">
-    OPEN MY LETTER 💗
-  </button>
-
+  <p class="subtitle">Before the celebrations begin, there is a little message waiting inside this special envelope.</p>
+  <button class="btn" onclick="openLetter()">OPEN MY LETTER 💗</button>
 </section>
-
 
 <!-- 3 LETTER -->
-
 <section class="screen hide" id="s3">
-
   <div class="eyebrow">✦ FROM SOMEONE SPECIAL ✦</div>
-
   <div class="glass fade">
-
     <div style="font-size:48px">🌹</div>
-
     <h2 class="script pink">Dear Bhuttduuu</h2>
-
     <div class="line"></div>
-
     <div class="letter">
-
-      <p>
-        Today is all about you.
-        A beautiful day for a beautiful person.
-      </p>
-
-      <p>
-        May your every morning bring a new reason
-        to smile, and every night bring beautiful dreams.
-      </p>
-
-      <p>
-        You deserve happiness, laughter,
-        wonderful memories and endless blessings.
-      </p>
-
-      <p class="script pink" style="font-size:32px">
-        Keep smiling, my Bhuttduuu! 💕
-      </p>
-
+      <p>Today is all about you. A beautiful day for a beautiful person.</p>
+      <p>May your every morning bring a new reason to smile, and every night bring beautiful dreams.</p>
+      <p>You deserve happiness, laughter, wonderful memories and endless blessings.</p>
+      <p class="script pink" style="font-size:32px">Keep smiling, my Bhuttduuu! 💕</p>
     </div>
-
   </div>
-
-  <button class="btn" onclick="goBalloons()">
-    LET'S CELEBRATE 🎈
-  </button>
-
+  <button class="btn" onclick="goBalloons()">LET'S CELEBRATE 🎈</button>
 </section>
-
 
 <!-- 4 BALLOONS -->
-
 <section class="screen hide" id="s4">
-
   <div class="eyebrow">✦ YOUR LITTLE SURPRISES ✦</div>
-
   <h2>Pop The <span class="script pink">Balloons</span></h2>
-
-  <p class="subtitle">
-    Eight magical surprises are waiting for you.
-    Pop them one by one! 🎈
-  </p>
-
+  <p class="subtitle">Eight magical surprises are waiting for you. Pop them one by one! 🎈</p>
   <div class="balloon-area" id="balloons"></div>
-
-  <div id="surpriseMessage">
-    Tap your first balloon 💗
-  </div>
-
-  <p id="progress" class="footer">
-    0 / 8 SURPRISES OPENED
-  </p>
-
-  <button class="btn hide" id="continueBtn" onclick="showGrandWish()">
-    UNLOCK GRAND WISH 💌
-  </button>
-
+  <div id="surpriseMessage">Tap your first balloon 💗</div>
+  <p id="progress" class="footer">0 / 8 SURPRISES OPENED</p>
+  <button class="btn hide" id="continueBtn" onclick="showGrandWish()">UNLOCK GRAND WISH 💌</button>
 </section>
-
 
 <!-- 5 GRAND WISH -->
-
 <section class="screen hide" id="s5">
-
   <div class="eyebrow">✦ A WISH FROM THE HEART ✦</div>
-
   <div class="big-icon">💖</div>
-
   <h1 class="script pink">Happy Birthday</h1>
-
   <h1 class="gold">BHUTTDUUUUU!</h1>
-
   <div class="line"></div>
-
   <div class="glass fade">
-
     <h2 class="script pink">My Special Wish</h2>
-
     <p class="subtitle">
-      May your life be filled with beautiful moments,
-      endless laughter, wonderful adventures
-      and all the happiness your heart can hold.
-      <br><br>
-      May every wish you make find its way to reality.
-      May you always shine, smile and stay blessed.
-      <br><br>
-      This day is yours.
-      Enjoy every beautiful second of it! 🥹💗
+      May your life be filled with beautiful moments, endless laughter, wonderful adventures and all the happiness your heart can hold.
+      <br><br>May every wish you make find its way to reality. May you always shine, smile and stay blessed.
+      <br><br>This day is yours. Enjoy every beautiful second of it! 🥹💗
     </p>
-
     <div style="font-size:38px">🌹🧿🌹</div>
-
   </div>
-
-  <button class="btn" onclick="showCake()">
-    WAIT... ONE BIG SURPRISE 🎁
-  </button>
-
+  <button class="btn" onclick="showCake()">WAIT... ONE BIG SURPRISE 🎁</button>
 </section>
-
 
 <!-- 6 CAKE REVEAL -->
-
 <section class="screen hide" id="s6">
-
   <div class="eyebrow">✦ THE GRAND CELEBRATION ✦</div>
-
   <h1 class="script pink">It's Your Dayyyy!</h1>
-
   <div class="cake">🎂</div>
-
   <h2 class="gold">HAPPY BIRTHDAY</h2>
-
   <h1 class="script pink">Bhuttduuuuu ❤️</h1>
-
   <div class="line"></div>
-
-  <p class="subtitle">
-    Make a wish, beautiful soul! ✨
-    <br>
-    This little celebration is all for you.
-  </p>
-
-  <button class="btn" onclick="showLove()">
-    OPEN MY FINAL MESSAGE ❤️
-  </button>
-
+  <p class="subtitle">Make a wish, beautiful soul! ✨<br>This little celebration is all for you.</p>
+  <button class="btn" onclick="showLove()">OPEN MY FINAL MESSAGE ❤️</button>
 </section>
 
-
 <!-- 7 FINAL MESSAGE -->
-
 <section class="screen hide" id="s7">
-
   <div class="eyebrow">✦ THE MOST SPECIAL MESSAGE ✦</div>
-
   <div class="big-icon">🫀</div>
-
   <h1 class="script pink">For My</h1>
-
   <h1 class="gold">Bhutttduuuuu</h1>
-
   <div class="line"></div>
-
   <div class="final-card fade">
-
     <div style="font-size:28px">😘 🧿 💕</div>
-
     <div class="love-message">
       Happpppppyyyyy Birthhhhdayyyyyyyy Bhutttduuuuuu Maruuuuuuuu 🧿😘😘❣️💕👻
       I Loveeeeeeeeeeeeeeeee Youuuuuuuuuuuuuuuuuuu Bhutttttttttduuuuuuuuuuuuuuuuuu Sooooooo Muchhhhhhh
       😘🧿😘😘❣️💕👻❤🫀😚🧿😘💓😘💕❣️👻❤😚🧿😘
     </div>
-
     <div class="line"></div>
-
     <h2 class="script gold">Forever Special 💗</h2>
-
   </div>
-
-  <div style="font-size:35px;margin:22px">
-    💕 🧿 👻 ❤️ 🌹
-  </div>
-
-  <p class="footer">
-    THIS LITTLE WORLD WAS CREATED JUST FOR YOU
-  </p>
-
-  <button class="btn" onclick="celebrateAgain()">
-    CELEBRATE AGAIN 🎉
-  </button>
-
+  <div style="font-size:35px;margin:22px">💕 🧿 👻 ❤️ 🌹</div>
+  <p class="footer">THIS LITTLE WORLD WAS CREATED JUST FOR YOU</p>
+  <button class="btn" onclick="celebrateAgain()">CELEBRATE AGAIN 🎉</button>
 </section>
 
-
 <script>
+const SECRET_PASSWORD = "Bhutt💕Yugraj";
 
 const messages = [
   "You deserve the most beautiful things in life. 🌹",
@@ -663,124 +272,108 @@ const messages = [
 ];
 
 let opened = 0;
-let heartTimer;
+let heartTimer = null;
 
 function screen(id) {
-  document.querySelectorAll(".screen").forEach(x =>
-    x.classList.add("hide")
-  );
-
-  document.getElementById(id).classList.remove("hide");
+  document.querySelectorAll(".screen").forEach(el => el.classList.add("hide"));
+  const next = document.getElementById(id);
+  if (next) next.classList.remove("hide");
   window.scrollTo({top:0,behavior:"smooth"});
 }
 
+function checkPassword() {
+  const input = document.getElementById("passwordInput");
+  const error = document.getElementById("errorMessage");
+
+  if (input.value === SECRET_PASSWORD) {
+    error.textContent = "Unlocked! Your surprise is waiting... 💖";
+    confetti(45);
+    setTimeout(() => screen("s1"), 850);
+  } else {
+    error.textContent = "Oops! That isn't quite right. Try again, Bhuttduuu 🥺💕";
+    input.value = "";
+    input.focus();
+  }
+}
+
+document.getElementById("passwordInput").addEventListener("keydown", function(event) {
+  if (event.key === "Enter") checkPassword();
+});
+
 function start() {
   const audio = document.getElementById("music");
-  audio.play().catch(()=>{});
-
+  audio.play().catch(() => {});
   screen("s2");
-
-  heartTimer = setInterval(makeHeart,900);
+  if (!heartTimer) heartTimer = setInterval(makeHeart, 900);
 }
 
-function openLetter() {
-  screen("s3");
-}
+function openLetter() { screen("s3"); }
 
 function goBalloons() {
   screen("s4");
-
   const area = document.getElementById("balloons");
   area.innerHTML = "";
+  opened = 0;
+  document.getElementById("surpriseMessage").textContent = "Tap your first balloon 💗";
+  document.getElementById("progress").textContent = "0 / 8 SURPRISES OPENED";
+  document.getElementById("continueBtn").classList.add("hide");
 
-  for(let i=0;i<8;i++) {
-    let b = document.createElement("button");
-    b.className = "balloon";
-    b.setAttribute("aria-label","Pop balloon "+(i+1));
-    b.onclick = () => pop(b);
-    area.appendChild(b);
+  for (let i = 0; i < 8; i++) {
+    const balloon = document.createElement("button");
+    balloon.type = "button";
+    balloon.className = "balloon";
+    balloon.setAttribute("aria-label", "Pop balloon " + (i + 1));
+    balloon.addEventListener("click", () => pop(balloon));
+    area.appendChild(balloon);
   }
 }
 
-function pop(b) {
-  if(b.classList.contains("popped")) return;
-
-  b.classList.add("popped");
-
-  document.getElementById("surpriseMessage")
-    .textContent = messages[opened];
-
+function pop(balloon) {
+  if (balloon.classList.contains("popped") || opened >= messages.length) return;
+  balloon.classList.add("popped");
+  document.getElementById("surpriseMessage").textContent = messages[opened];
   opened++;
+  document.getElementById("progress").textContent = opened + " / 8 SURPRISES OPENED";
 
-  document.getElementById("progress")
-    .textContent = opened+" / 8 SURPRISES OPENED";
-
-  if(opened===8) {
-    document.getElementById("surpriseMessage")
-      .textContent = "You unlocked all eight surprises! 💖";
-
-    document.getElementById("continueBtn")
-      .classList.remove("hide");
+  if (opened === 8) {
+    document.getElementById("surpriseMessage").textContent = "You unlocked all eight surprises! 💖";
+    document.getElementById("continueBtn").classList.remove("hide");
+    confetti(55);
   }
 }
 
-function showGrandWish() {
-  screen("s5");
-  confetti(60);
-}
-
-function showCake() {
-  screen("s6");
-  confetti(120);
-}
-
-function showLove() {
-  screen("s7");
-  confetti(180);
-}
+function showGrandWish() { screen("s5"); confetti(60); }
+function showCake() { screen("s6"); confetti(120); }
+function showLove() { screen("s7"); confetti(180); }
 
 function makeHeart() {
-  const h = document.createElement("div");
-  h.className="heart";
-  h.textContent=["❤️","💕","💗","✨","🌸","🧿"]
-    [Math.floor(Math.random()*6)];
-
-  h.style.left=Math.random()*100+"vw";
-  h.style.fontSize=(18+Math.random()*25)+"px";
-
-  document.body.appendChild(h);
-
-  setTimeout(()=>h.remove(),7000);
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.textContent = ["❤️","💕","💗","✨","🌸","🧿"][Math.floor(Math.random() * 6)];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 25) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 7000);
 }
 
 function confetti(total) {
-  for(let i=0;i<total;i++) {
-    setTimeout(()=>{
-      const c=document.createElement("div");
-      c.className="confetti";
-      c.style.left=Math.random()*100+"vw";
-
-      c.style.background=[
-        "#ff9fcf","#f7d99b",
-        "#d4a5ff","#ffffff",
-        "#ff6b9d"
-      ][Math.floor(Math.random()*5)];
-
-      c.style.animationDuration=(3+Math.random()*3)+"s";
-
-      document.body.appendChild(c);
-
-      setTimeout(()=>c.remove(),6500);
-    },i*15);
+  for (let i = 0; i < total; i++) {
+    setTimeout(() => {
+      const piece = document.createElement("div");
+      piece.className = "confetti";
+      piece.style.left = Math.random() * 100 + "vw";
+      piece.style.background = ["#ff9fcf","#f7d99b","#d4a5ff","#ffffff","#ff6b9d"][Math.floor(Math.random() * 5)];
+      piece.style.animationDuration = (3 + Math.random() * 3) + "s";
+      document.body.appendChild(piece);
+      setTimeout(() => piece.remove(), 6500);
+    }, i * 15);
   }
 }
 
 function celebrateAgain() {
   confetti(180);
-  makeHeart();
+  for (let i = 0; i < 12; i++) setTimeout(makeHeart, i * 180);
 }
-
 </script>
-
 </body>
 </html>
