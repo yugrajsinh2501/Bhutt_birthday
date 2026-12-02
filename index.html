@@ -376,6 +376,28 @@ h2 {
 #passwordScreen .btn:active {
   transform:scale(.94);
 }
+
+  function checkPassword() {
+
+  const password = document.getElementById("passwordInput").value;
+  const error = document.getElementById("errorMessage");
+
+  if(password === "Bhutt💕Yugraj") {
+
+    error.textContent = "Welcome to your magical world! 💖";
+
+    setTimeout(() => {
+      screen("s1");
+    }, 1000);
+
+  } else {
+
+    error.textContent = "Oops! Try again, my Bhuttduuu 🥺💕";
+
+    document.getElementById("passwordInput").value = "";
+
+  }
+}
 </style>
 </head>
 
