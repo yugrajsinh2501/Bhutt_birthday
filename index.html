@@ -310,6 +310,72 @@ h2 {
   letter-spacing:2px;
   margin-top:25px;
 }
+  /* ROMANTIC PASSWORD THEME */
+
+#passwordScreen {
+  background:
+    radial-gradient(circle at 50% 20%, #70204e88, transparent 45%),
+    radial-gradient(circle at bottom, #4b123e, #09030e 75%);
+  overflow:hidden;
+}
+
+#passwordScreen:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:
+    radial-gradient(#fff 1px,transparent 1px),
+    radial-gradient(#ff8acb 1px,transparent 1px);
+  background-size:45px 45px,75px 75px;
+  animation:stars 12s linear infinite;
+  opacity:.4;
+  pointer-events:none;
+}
+
+@keyframes stars {
+  from {background-position:0 0,0 0;}
+  to {background-position:100px 150px,-80px 100px;}
+}
+
+#passwordScreen .big-icon {
+  font-size:85px;
+  filter:drop-shadow(0 0 25px #ff42ad);
+  animation:heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat {
+  0%,100% {transform:scale(1);}
+  50% {transform:scale(1.16);}
+}
+
+#passwordScreen h1 {
+  text-shadow:0 0 15px #ff42ad,0 0 35px #ff42ad;
+}
+
+#passwordScreen h2 {
+  text-shadow:0 0 20px #ff75c4;
+}
+
+#passwordScreen input {
+  outline:none;
+  border:1px solid #ff75c4 !important;
+  box-shadow:0 0 18px #ff42ad88;
+  backdrop-filter:blur(12px);
+}
+
+#passwordScreen input:focus {
+  box-shadow:0 0 30px #ff42ad;
+}
+
+#passwordScreen .btn {
+  background:linear-gradient(110deg,#ff55ad,#ffd6a0);
+  box-shadow:0 0 20px #ff42ad,0 0 40px #ff42ad55;
+  transition:.3s;
+}
+
+#passwordScreen .btn:active {
+  transform:scale(.94);
+}
 </style>
 </head>
 
@@ -319,7 +385,7 @@ h2 {
 
 <!-- 1 INTRO -->
 
-<section class="screen" id="s1">
+<section class="screen hide" id="s1">
 
   <div class="eyebrow">A SPECIAL DAY • A SPECIAL PERSON</div>
 
